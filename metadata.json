@@ -1,0 +1,8 @@
+{
+  "name": "Remix Bharat Ride",
+  "description": "Indian Highway Motorcycle Racing Game set across Mumbai, Delhi, Jaipur, and Ladakh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
